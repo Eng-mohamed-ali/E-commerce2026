@@ -1,4 +1,4 @@
-import Password from "../component/pwd";
+import Password from "../component/feartures";
 
 
 // w-full max-w-md p-8 space-y-6 bg-transperent md:bg-white rounded-lg shadow-md
